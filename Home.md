@@ -1,6 +1,8 @@
-teamBuildV1.py notes:
+# teamBuildV1.py notes:
 
-BNB sort issue:
+
+## BNB sort issue:
+
 
 **Sorted by: player.evaluation:**
 
