@@ -7,6 +7,7 @@
 Time: 777.4741406440735 s
 
 Team price: 99.5
+<br>
 Team value: 9.200000000000001
 
 <br>
@@ -15,7 +16,7 @@ Team value: 9.200000000000001
 
 Time: 1432.4866557121277 s
 
-Team price: 99.79999999999998
+Team price: 99.79999999999998 <br>
 Team value: 9.0
 
 <br>
@@ -24,7 +25,7 @@ Team value: 9.0
 
 Time: 355.73986172676086 s
 
-Team price: 93.99999999999999
+Team price: 93.99999999999999 <br>
 Team value: 9.24
 
 
